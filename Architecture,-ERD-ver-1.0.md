@@ -1,5 +1,5 @@
 # ERD ver 1.0 
-![image](https://user-images.githubusercontent.com/119172260/235160303-a89a2842-843c-405a-833e-e8f7552b82ff.png)
+![image](https://user-images.githubusercontent.com/119172260/236276177-7b82da1f-69e0-4778-a7c3-39d2b1afb284.png)
 # Architecture ver 1.0
 
 
